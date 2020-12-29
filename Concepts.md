@@ -1,6 +1,8 @@
 - INSTRUMENT
 - Parameter
-- Sequence
+- [Sequencer](Sequencer)
 - FX
 - Preset
 - Controller
+
+
